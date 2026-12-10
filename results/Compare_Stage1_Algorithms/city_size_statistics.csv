@@ -1,0 +1,16 @@
+cities,A,B,U,p,decision (5%)
+10,Hill climbing,Simulated annealing,450.0,1.0,Cannot reject H0
+10,Hill climbing,Tabu search,450.0,1.0,Cannot reject H0
+10,Simulated annealing,Tabu search,450.0,1.0,Cannot reject H0
+20,Hill climbing,Simulated annealing,450.0,1.0,Cannot reject H0
+20,Hill climbing,Tabu search,450.0,1.0,Cannot reject H0
+20,Simulated annealing,Tabu search,450.0,1.0,Cannot reject H0
+30,Hill climbing,Simulated annealing,343.0,0.0932,Cannot reject H0
+30,Hill climbing,Tabu search,386.0,0.3055,Cannot reject H0
+30,Simulated annealing,Tabu search,457.5,0.9122,Cannot reject H0
+40,Hill climbing,Simulated annealing,314.0,0.0407,Reject H0: Hill climbing gives shorter tours
+40,Hill climbing,Tabu search,308.0,0.0331,Reject H0: Hill climbing gives shorter tours
+40,Simulated annealing,Tabu search,439.0,0.8749,Cannot reject H0
+50,Hill climbing,Simulated annealing,430.0,0.7724,Cannot reject H0
+50,Hill climbing,Tabu search,358.5,0.1777,Cannot reject H0
+50,Simulated annealing,Tabu search,372.5,0.253,Cannot reject H0

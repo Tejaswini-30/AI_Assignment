@@ -1,0 +1,7 @@
+tour_eval,shortest_mean,mean,shortest_best,best,most_consistent
+5000,Hill climbing,614.258,Hill climbing,568.425,Simulated annealing
+10000,Simulated annealing,593.791,"Hill climbing, Simulated annealing",559.865,Simulated annealing
+20000,Simulated annealing,584.505,"Hill climbing, Simulated annealing",559.865,Simulated annealing
+50000,Simulated annealing,578.755,"Hill climbing, Simulated annealing, Tabu search",559.865,Hill climbing
+100000,Hill climbing,574.868,"Hill climbing, Simulated annealing, Tabu search",559.865,Simulated annealing
+200000,Simulated annealing,570.899,"Hill climbing, Simulated annealing, Tabu search",559.865,Simulated annealing

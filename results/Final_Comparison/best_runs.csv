@@ -1,0 +1,11 @@
+cities,algorithm,seed,start_city,random_tour_length,best_length
+10,Simulated annealing,0,City_34,549.5,298.412
+10,Genetic algorithm,0,City_34,549.5,298.412
+20,Simulated annealing,0,City_31,1136.915,370.953
+20,Genetic algorithm,0,City_31,1136.915,370.953
+30,Simulated annealing,1,City_9,1656.08,479.39
+30,Genetic algorithm,8,City_15,1871.995,479.39
+40,Simulated annealing,4,City_20,2020.948,496.771
+40,Genetic algorithm,14,City_8,2161.007,521.313
+50,Simulated annealing,15,City_14,2648.298,559.865
+50,Genetic algorithm,9,City_30,2631.87,678.635

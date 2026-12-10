@@ -1,0 +1,3 @@
+tour_eval,shortest_mean,mean,most_consistent,std,most_runs_at_best
+20000,Simulated annealing,588.108,Simulated annealing,13.013,Hill climbing
+200000,Hill climbing,568.338,Hill climbing,6.674,Tabu search

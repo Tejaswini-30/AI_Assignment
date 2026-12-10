@@ -1,0 +1,4 @@
+algorithm,median_evals_5pct,runs_within_5pct,median_evals_2pct,runs_within_2pct,median_evals_1pct,runs_within_1pct
+Hill climbing,18500.0,30,45000.0,13,60000.0,5
+Simulated annealing,73500.0,30,82000.0,10,83000.0,8
+Tabu search,31000.0,25,54000.0,10,46000.0,7

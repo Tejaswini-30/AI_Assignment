@@ -1,0 +1,6 @@
+cities,U,p,decision (5%)
+10,450.0,1.0,Cannot reject H0
+20,449.5,1.0,Cannot reject H0
+30,420.0,0.6614,Cannot reject H0
+40,13.0,0.0,Reject H0: Simulated annealing gives shorter tours
+50,0.0,0.0,Reject H0: Simulated annealing gives shorter tours

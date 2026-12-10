@@ -1,0 +1,6 @@
+cities,shorter_best,shorter_mean,more_consistent,mean_difference
+10,tie,tie,tie,0.0
+20,tie,Simulated annealing,Simulated annealing,0.115
+30,tie,Simulated annealing,Genetic algorithm,0.378
+40,Simulated annealing,Simulated annealing,Simulated annealing,66.764
+50,Simulated annealing,Simulated annealing,Simulated annealing,191.129
