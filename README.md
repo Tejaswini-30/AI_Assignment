@@ -50,15 +50,13 @@ Read them in this order.
 
 | # | Notebook | What it does | Output folder in `results/` |
 | --- | --- | --- | --- |
-| 1 | `hill_climbing_random_cities.ipynb` | Hill climbing on 10, 20, 30, 40 and 50 randomly chosen cities, 30 runs each; best route per size, before/after tour length. | `Hill_Climbing/` |
-| 2 | `simulated_annealing.ipynb` | Simulated annealing on the same sizes; **section 3b is the start-temperature study** (1, 5, 10, 20, 50, 100, 200) that justifies the start temperature of 20; routes and before/after length. | `Simulated_Annealing/` |
-| 3 | `tabu_search_random_cities.ipynb` | Tabu search on the same sizes. | `Tabu_Search/` |
-| 4 | `compare_all_stage1_algorithms.ipynb` | **Stage 1 comparison.** The three algorithms at six budgets (5,000 to 200,000 evaluations) on 50 cities; convergence curves; consistency; run time; Mann-Whitney U hypothesis tests. **Section 10 repeats the comparison at 10, 20, 30, 40 and 50 cities (scalability).** | `Compare_Stage1_Algorithms/` |
-| 5 | `budget_compare2.ipynb` | Same budget study with a win-probability chart and box plots. See the note on shared output folders below. | `Compare_Stage1_Algorithms/` (shared) |
-| 6 | `stage2_sa_vs_genetic2.ipynb` | **Stage 2.** Genetic algorithm against simulated annealing at 10, 20, 30, 40 and 50 cities, 30 runs each; charts, convergence, best routes, hypothesis test per size. | `Final_Comparision/` |
+| 1 | `hill_climbing.ipynb` | Hill climbing on 10, 20, 30, 40 and 50 randomly chosen cities, 30 runs each; best route per size, before/after tour length. | `Hill_Climbing/` |
+| 2 | `simulated_annealing.ipynb` | Simulated annealing on the same sizes and tour eval; **section 3b is the start-temperature study** (1, 5, 10, 20, 50, 100, 200) that justifies the start temperature of 20; routes and before/after length. | `Simulated_Annealing/` |
+| 3 | `tabu_search.ipynb` | Tabu search on the same sizes and tour eval. | `Tabu_Search/` |
+| 4 | `genetic_algorithm.ipynb` | Genetic algorithm on same sizes and tour eval | `Genetic_algorithm/` |
+| 5 | `compare_all_stage1_algorithms.ipynb` | **Stage 1 comparison.** The three algorithms at six budgets (5,000 to 200,000 evaluations) on 50 cities; convergence curves; consistency; run time; Mann-Whitney U hypothesis tests. **Section 10 repeats the comparison at 10, 20, 30, 40 and 50 cities (scalability).** | `Compare_Stage1_Algorithms/` |
+| 6 | `sa_vs_genetic2.ipynb` | **Stage 2.** Genetic algorithm against simulated annealing at 10, 20, 30, 40 and 50 cities, 30 runs each; charts, convergence, best routes, hypothesis test per size. | `Final_Comparision/` |
 | 7 | `start_city_all_algorithms.ipynb` | Robustness check: does simulated annealing still win if **every** algorithm starts from the same city? Four algorithms, two budgets, 30 runs. | `Start_City_Comparison/` |
-
-> **Shared folder note:** notebooks 4 and 5 both write to `results/Compare_Stage1_Algorithms/` and use some of the same file names, so running one overwrites the other's files. To keep both, change the line `RESULTS = Path("results")/ "Compare_Stage1_Algorithms"` in one of them (for example to `"Budget_Study"`).
 
 ## How to run
 
@@ -108,4 +106,4 @@ Python (NumPy, pandas, Matplotlib, SciPy), written to PEP 8 with docstrings on t
 
 ## AI-use declaration
 
-The code, notebooks and report were drafted with the help of an AI assistant (Claude, by Anthropic). I reviewed the code, ran the experiments and understand the methods and results described here. *(Edit to match the module's wording.)*
+The code quality of notebooks was enhanced with help of AI and run on my system and understood all part. Understood the concept of Hill climbing, Simulated Annealing, Tabu Search and Genetic Algorithm using AI. It has given me suggestions for tuning the algorithms which I understood and used.
