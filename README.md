@@ -9,7 +9,7 @@ Four algorithms are implemented and compared in Jupyter notebooks:
 | Stage 1 | Hill climbing, simulated annealing, tabu search (all use 2-opt moves) |
 | Stage 2 | Genetic algorithm (edge recombination crossover, insert mutation) against the best Stage 1 algorithm |
 
-## Headline result (50 cities, 200,000 tour evaluations, 30 independent runs)
+## Headline result (50 cities, 20,000 tour evaluations, 30 independent runs)
 
 | Algorithm | Best | Mean | Worst | Std | Runs at best |
 | --- | --- | --- | --- | --- | --- |
